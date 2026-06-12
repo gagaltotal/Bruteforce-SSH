@@ -71,7 +71,11 @@ python bruteforce_ssh.py --help
 
 Usage
 
+![Screen Capture](https://raw.githubusercontent.com/gagaltotal/Bruteforce-SSH/refs/heads/main/Screenshot%20from%202026-06-12%2014-09-12.png)
+
 Display Help Information
+
+![Screen Capture](https://raw.githubusercontent.com/gagaltotal/Bruteforce-SSH/refs/heads/main/Screenshot%20from%202026-06-12%2014-09-55.png)
 
 ```bash
 python bruteforce_ssh.py --help
